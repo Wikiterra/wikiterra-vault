@@ -10,7 +10,7 @@
     "postProcess": true,
     "displayProgress": true,
     "inlineHTML": false,
-    "exportPath": "C:\\Users\\d7\\Downloads",
+    "exportPath": "",
     "filesToExport": [],
     "useFallbackRenderer": false,
     "addBodyClasses": true,
